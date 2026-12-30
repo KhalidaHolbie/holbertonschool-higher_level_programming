@@ -7,6 +7,7 @@ This repository contains my Python programming exercises and assignments complet
 | # | Task | Description | Concepts |
 |---|---|---|---|
 | 0 | Positive, Negative or Zero | Checks whether a randomly generated number is positive, negative, or zero. | Random module, conditional statements (`if`, `elif`, `else`) |
+| 1 | Last Digit | Extracts and evaluates the last digit of a randomly generated signed number. | `abs()`, modulo operator (`%`), conditional statements, string formatting |
 
 ## Technologies & Tools
 
